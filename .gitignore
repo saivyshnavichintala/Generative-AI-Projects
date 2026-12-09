@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+.vscode/
+
+Session4/MODEL/EMBEDDINGS/output/all_embeddings.pt
+Session4/MODEL/TOKENIZATION/output/tokenized_data.jsonl
